@@ -164,6 +164,16 @@ row.addEventListener("click",event => {
   if (index===current) showProduct(order[index]);
   else activate(index);
 });
+row.addEventListener("keydown", event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+  if (!step) return;
+  event.preventDefault();
+  playing = false;
+  activate((current + step + order.length) % order.length);
+  row.children[current].focus({ preventScroll: true });
+  schedule();
+});
 activate(current);
 for (const button of document.querySelectorAll("[data-step]")) {
   button.onclick = () => {
