@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru" data-type="product">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="product">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#f4efe6">
+<meta name="description" content="ПРАГ — каталог межкомнатных дверей. Сравните модели и соберите подборку для своего интерьера.">
+<title>ПРАГ — студия межкомнатных дверей</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%232e241e'/%3E%3Cpath d='M15 37V11h18v26M21 37V16h12' fill='none' stroke='%23f4efe6' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="shop.js"></script>
+</head>
+<body>
+<a class="skip" href="#catalog">К каталогу</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="#" class="brand" aria-label="ПРАГ, главная"><span class="mark" aria-hidden="true"></span>ПРАГ<span class="brand-note">СТУДИЯ<br>ДВЕРЕЙ</span></a>
+    <nav aria-label="Основная навигация"><a href="#catalog">Каталог</a><a href="#materials">Материалы</a><a href="#help">Как выбрать</a></nav>
+    <button class="outline bag" data-bag aria-label="Открыть подборку"><span class="bag-icon" aria-hidden="true"></span>Подборка <span class="count">0</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="hero-title" data-enter>
+    <div class="showcase">
+<div class="show-title"><h1 id="hero-title">Двери для <br>вашего <em>дома</em></h1></div>
+<div class="show-info"><p class="caption-label">Межкомнатные двери</p><p id="live-name" aria-live="polite">Арка</p><span id="live-finish">Слоновая кость</span><a class="explore" href="#catalog">Смотреть коллекцию</a></div>
+<div class="door-line" role="group" aria-label="Выберите дверь"></div>
+<div class="collection-controls"><button data-step="-1" aria-label="Предыдущая дверь">‹</button><span id="position">3 / 12</span><button data-step="1" aria-label="Следующая дверь">›</button><button id="playback" type="button" aria-label="Приостановить смену моделей">Ⅱ</button></div>
+</div>
+</section>
+
+  <section class="rooms wrap" aria-labelledby="rooms-title">
+    <div class="rooms-heading"><h2 id="rooms-title">Дверь в интерьере</h2><p>Посмотрите, как свет меняет оттенок дерева и матовой эмали.</p></div>
+    <div class="rooms-wall">
+      <button class="room-pair" data-room="walnut" type="button"><span class="room-image"><img loading="lazy" src="assets/hero.webp" alt="Ореховая дверь у окна в солнечном интерьере"></span><span class="room-note"><span class="room-tone" style="background:#724b35"></span><strong>Тёплый орех</strong><span>Тёмный шпон на фоне песочной стены.</span><span class="room-link">Открыть модель ↗</span></span></button>
+      <button class="room-pair" data-room="ivory" type="button"><span class="room-image"><img loading="lazy" src="assets/interior-ivory.webp" alt="Светлая филёнчатая дверь рядом с консолью"></span><span class="room-note"><span class="room-tone" style="background:#ded5bd"></span><strong>Слоновая кость</strong><span>Боковой свет подчёркивает глубину профиля.</span><span class="room-link">Открыть модель ↗</span></span></button>
+      <button class="room-pair" data-room="olive" type="button"><span class="room-image"><img loading="lazy" src="assets/interior-olive.webp" alt="Оливковая дверь в комнате с растениями"></span><span class="room-note"><span class="room-tone" style="background:#53634b"></span><strong>Оливковая эмаль</strong><span>Приглушённый зелёный рядом с натуральным камнем.</span><span class="room-link">Открыть модель ↗</span></span></button>
+      <button class="room-pair" data-room="oak" type="button"><span class="room-image"><img loading="lazy" src="assets/interior-oak.webp" alt="Дубовая дверь в комнате с низкой консолью"></span><span class="room-note"><span class="room-tone" style="background:#b28b61"></span><strong>Светлый дуб</strong><span>Медовые волокна дерева в вечернем свете.</span><span class="room-link">Открыть модель ↗</span></span></button>
+    </div>
+  </section>
+  <section class="catalog wrap" id="catalog">
+    <div class="section-heading" data-reveal>
+      <div><p class="kicker"><span></span> Коллекция ПРАГ</p><h2>Каталог дверей</h2></div>
+      <div class="filters" id="filters" role="group" aria-label="Фильтр каталога">
+        <button type="button" aria-pressed="true" data-filter="all">Все двери</button>
+        <button type="button" aria-pressed="false" data-filter="veneer">Шпон</button>
+        <button type="button" aria-pressed="false" data-filter="enamel">Эмаль</button>
+        <button type="button" aria-pressed="false" data-filter="hidden">Скрытые</button>
+      </div>
+    </div>
+    <div class="products" id="products"></div>
+    <p class="demo-note">Модели и цены приведены для примера.</p>
+  </section>
+
+  <section class="materials" id="materials">
+    <div class="wrap material-grid" data-reveal>
+      <figure class="material-photo"><img src="assets/interior-ivory.webp" alt="Классическая дверь цвета слоновой кости с филёнками и латунной ручкой" loading="lazy"></figure>
+      <div class="material-copy">
+        <p class="kicker"><span></span> Материалы и отделки</p>
+        <h2>От дерева<br>до эмали</h2>
+        <p>Рисунок шпона добавляет интерьеру фактуру. Однотонная эмаль помогает связать дверь с цветом стен или мебели.</p>
+        <dl>
+          <div><dt>Натуральный шпон</dt><dd>Дуб и орех с видимым рисунком волокон.</dd></div>
+          <div><dt>Матовая эмаль</dt><dd>Ровная поверхность и мягкие оттенки без блеска.</dd></div>
+          <div><dt>Скрытый короб</dt><dd>Полотно в одной плоскости со стеной, без наличников.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="help wrap" id="help" data-reveal>
+    <div><p class="kicker"><span></span> Перед покупкой</p><h2>Как выбрать дверь</h2><p>Соберите подходящие модели в подборку. Её можно скачать и взять с собой на замер.</p><button class="button" data-bag>Открыть подборку</button></div>
+    <div class="faq">
+      <details><summary>Как измерить проём?</summary><p>Измерьте ширину и высоту в нескольких точках и запишите наименьшие значения. Отдельно измерьте толщину стены. Если пол ещё в ремонте, учтите высоту будущего покрытия.</p></details>
+      <details><summary>Как определить сторону открывания?</summary><p>Встаньте со стороны, в которую дверь открывается на вас. Если петли слева, дверь левая, если справа — правая. Оставьте место для ручки и полного открывания полотна.</p></details>
+      <details><summary>Когда выбирать скрытую дверь?</summary><p>Определитесь с моделью до финишной отделки стен. Скрытый короб обычно устанавливают до штукатурки и покраски, а порядок работ уточняют по монтажной схеме выбранной системы.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a href="#" class="brand"><span class="mark" aria-hidden="true"></span>ПРАГ</a>
+    <nav aria-label="Навигация в подвале"><a href="#catalog">Каталог</a><a href="#materials">Материалы</a><a href="#help">Как выбрать</a></nav>
+    <span>Демонстрационный магазин</span>
+  </div>
+</footer>
+<dialog id="product-dialog" class="product-dialog" aria-labelledby="product-title">
+  <button class="close" data-close aria-label="Закрыть">×</button>
+  <div id="product-details"></div>
+</dialog>
+<dialog id="bag-dialog" class="bag-dialog" aria-labelledby="bag-title">
+  <button class="close" data-close aria-label="Закрыть">×</button>
+  <h2 id="bag-title">Ваша подборка</h2>
+  <div id="bag-items"></div>
+  <div class="bag-footer" id="bag-footer" hidden><p><span>Ориентировочная сумма</span><strong id="total"></strong></p><button class="button" id="download" type="button">Скачать подборку</button></div>
+</dialog>
+<div class="toast" role="status" id="toast"></div>
+</body>
+</html>
+
+
